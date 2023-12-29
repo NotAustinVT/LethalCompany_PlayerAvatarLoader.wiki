@@ -43,7 +43,7 @@ Dynamic Bones cannot be added to the mod's release as it is a paid unity asset. 
 - Inside of this mod's BodyReplacement.cs, remove the bulk comment around "AddModelScripts()"
 - Build the solution and overwrite an installed version of this mod's dll
 
-### Applying Dynamic Bones To Your Model
+### Applying Dynamic Bones To Your Model:
 - Create an XML file that's name is your Steam64 ID inside of this mod's "Avatars" folder (this can be used alongside blendshapes).
 - Structure the XML nodes as follows: root > Suitname > DynBones. (Suitname is the name of your suit without any spaces)
 - Inside of DynBones, create as many nodes as you have bones that you wish to use. Name each node Bone1, Bone2, Bone3 etc...
@@ -58,7 +58,7 @@ Dynamic Bones cannot be added to the mod's release as it is a paid unity asset. 
   - vD_gravity / Dynamic bone script gravity (formatted value1%/value2%/value3, where each "valueX" is replaced with the first, second and third value)
   - sD_exclude / Dynamic bone script exclude (formatted bone1%/bone2%/bone3 etc., where each "BoneX" is replaced with a bone you want to exclude from the dynamic bone's movement. Should be included but left empty if no bones are to be excluded)
 
-### About Colliders
+### About Colliders:
 DISCLAIMER: Dynamic Bone Colliders are able to be inserted but will not function in current versions of this mod. The below information is a guide on how they are to be added into the game for use in future versions (if dynamic bone support is continued).
 
 - Inside of the Suitname node, create a ColBones node.
