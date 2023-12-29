@@ -11,4 +11,6 @@
   - Inside of each Blend(X) node set the inner text to "Index%/Value". Index should be the index of the blendshape in unity, Value should be the new value you want the blendshape to be when performing the emote (Ex: 0%/50, would use index 0 at value 50).
   - NOTE: to prevent errors, all blendshapes used by emotes should ALSO be in the Default node.
 
+
+
 # Using Dynamic Bones
