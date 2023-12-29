@@ -26,7 +26,7 @@
 
 # Using Dynamic Bones
 ### DISCLAIMER:
-Dynamic Bones cannot be added to the mod's release as it is a paid unity asset. However, for those who own Dynamic Bones and wish to make use of it, the mod does support using it with some added work. Jiggle Physics is a FREE alternative to dynamic bones that requires no setup outside of unity and is recommended over using Dynamic Bones. To those of you who are determined to use Dynamic Bones, here is how...
+Dynamic Bones cannot be added to the mod's release as it is a paid unity asset. However, for those who own Dynamic Bones and wish to make use of it, the mod does support using it with some added work. [Jiggle Physics](https://github.com/naelstrof/UnityJigglePhysics) is a FREE alternative to dynamic bones that requires no setup outside of unity and is recommended over using Dynamic Bones. To those of you who are determined to use Dynamic Bones, here is how...
 
 ### What you will need:
 - This mod's source code
