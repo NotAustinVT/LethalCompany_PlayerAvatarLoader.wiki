@@ -22,6 +22,8 @@
   - Inside of each Blend(X) node set the inner text to "Index%/Value". Index should be the index of the blendshape in unity, Value should be the new value you want the blendshape to be when performing the emote (Ex: 0%/50, would use index 0 at value 50).
   - NOTE: to prevent errors, all blendshapes used by emotes should ALSO be in the Default node.
 
+### [Example XML](https://github.com/NotAustinVT/LethalCompany_PlayerAvatarLoader/blob/main/Example%20XMLs/BlendShapeExample.xml)
+
 
 
 # Using Dynamic Bones
@@ -68,3 +70,5 @@ DISCLAIMER: Dynamic Bone Colliders are able to be inserted but will not function
   - fC_height / Collider bone script height
   - sC_direction / Collider bone script direction (accepts X, Y or Z)
   - sC_bound / Collider bone script bound (accepts Inside or Outside)
+
+### [Example XML](https://github.com/NotAustinVT/LethalCompany_PlayerAvatarLoader/blob/main/Example%20XMLs/DynBoneExample.xml)
