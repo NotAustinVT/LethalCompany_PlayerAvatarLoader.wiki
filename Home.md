@@ -5,7 +5,7 @@
   - Inside of Default, create as many nodes as you have blendshapes that you wish to use. Name each node Blend1, Blend2, Blend3 etc...
   - Inside of each Blend(X) node set the inner text to "Index%/Value". Index should be the index of the blendshape in unity, Value should be the default value you want the blendshape to be (Ex: 0%/50, would use index 0 at value 50).
 
-### Set Emote Values
+### Set Emote Values:
   - Inside of the BlendShapes node, create an Emote(X) node for each emote you want to add blendshapes to. (X) should be replaced with "1" to be used for the dance emote, or "2" for the point emote.
   - Inside of Emote(X), create as many nodes as you have blendshapes that you wish to alter. Name each node Blend1, Blend2, Blend3 etc...
   - Inside of each Blend(X) node set the inner text to "Index%/Value". Index should be the index of the blendshape in unity, Value should be the new value you want the blendshape to be when performing the emote (Ex: 0%/50, would use index 0 at value 50).
