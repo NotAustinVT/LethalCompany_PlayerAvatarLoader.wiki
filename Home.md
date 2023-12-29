@@ -14,3 +14,10 @@
 
 
 # Using Dynamic Bones
+### DISCLAIMER:
+Dynamic Bones cannot be added to the mod's release as it is a paid unity asset. However, for those who own Dynamic Bones and wish to make use of it, the mod does support using it with some added work.
+
+### What you will need:
+- This mod's source code
+- Visual Studio
+- Dynamic Bones
