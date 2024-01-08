@@ -1,7 +1,8 @@
 # Base Instructions
 - Create your asset bundle by following the ModelReplacementAPI Unity workflow HERE: https://github.com/BunyaPineTree/LethalCompany_ModelReplacementAPI/wiki/Using-the-Unity-Workflow
-- Add every model you wish to have into one scene.
-- Set every model's "Asset Bundle Name" to YOUR Steam64 ID.
+- Create a new "ModelReplacementSDK > Create Project".
+- In the new project, set "Assetbundle Name" to YOUR Steam64 ID
+- Set each model's "Project" to the project you created.
 - Set each model's "Asset Name" to the suit name you want to replace. (Ex: To replace the default orange suit you should name it "Orange suit", but to replace the hazard suit you should name it "Hazard suit".)
 - Build the asset bundle and check the bundle's .Manifest to be sure all of your assets are present.
 - Share your asset bundle with all players using the mod.
